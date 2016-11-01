@@ -23,4 +23,5 @@ $allow_func = array(<br/>
 )<br/>
 * Tất cả các js liên quan đến module shop nằm trong file shops.js
 * Các hàm(ký hiệu op) của module nằm trong thư mục function của module
+* Code plugin bằng cách tạo file mới trong thư mục:includes/plugin->sau khi tạo file mới cần vào cấu hình site để kích hoạt file mới vừa tạo
 
